@@ -6,6 +6,37 @@ Reviews uses semantic versioning. The first non-alpha release is 0.0.1.
 
 ## [Unreleased]
 
+### Security
+
+- mdex is 0.15.1 and mdex_native is 0.3.6 (both published 2026-12-04, meeting
+  the 7-day release-age rule), fixing ten MDEx advisories
+  (EEF-CVE-2026-129522, 131906, 134915, 134916, 135699, 135775, 136129,
+  136130, 136268, 137162) and pulling in Comrak 1.3 security fixes
+  (GHSA-4ph3-gfgp-5p93, GHSA-3cq8-vvcj-gq29).
+- yaml_elixir is 2.13.0 (published 2026-12-03, meeting the 7-day rule), fixing
+  EEF-CVE-2026-140436 (GHSA-598v-rvxm-fcp8): exponential alias expansion in
+  `YamlElixir.Mapper`. Reviews only reads the operator-owned `REVIEWS_CONFIG`
+  file at boot.
+- phoenix is 1.8.19, fixing EEF-CVE-2026-121807 (GHSA-mp48-9ff3-7rrv):
+  excessive memory use when decoding socket messages, plus the missing `priv/`
+  JS assets from 1.8.18. Published 2026-12-14, inside the 7-day rule
+  (security exception).
+- phoenix_live_view is 1.2.17, fixing EEF-CVE-2026-144442
+  (GHSA-j3px-pm98-mpw3, `dynamic_tag/1` XSS from 1.2.16) along with
+  CVE-2026-147458 (GHSA-2q9v-377w-w77r), CVE-2026-144882
+  (GHSA-f9gv-6744-g3xg), and CVE-2026-134907. Published 2026-12-14, inside
+  the 7-day rule (security exception).
+- mint is 1.12.1, fixing six advisories from 1.12.0 including critical
+  EEF-CVE-2026-144982 (GHSA-7hwx-r6jm-pwgw, hostname check skipped in default
+  `partial_chain`), high EEF-CVE-2026-140329 (GHSA-3c5g-5rm7-34j5), and four
+  medium HTTP/1 and HTTP/2 DoS advisories (134902, 142018, 143856, 144881),
+  plus 1.12.1's macOS trust-store `MatchError` fix. Published 2026-12-14,
+  inside the 7-day rule (security exception).
+- hpax is 1.1.1, fixing three HPACK advisories: EEF-CVE-2026-129527
+  (GHSA-7989-xcgc-c464), EEF-CVE-2026-139970 (GHSA-q77q-96f5-6mh9), and
+  EEF-CVE-2026-144493 (GHSA-w8f2-6855-r9xf). Published 2026-12-11, inside the
+  7-day rule (security exception).
+
 ## [0.0.5] - 2026-11-25
 
 0.0.5 lets you configure the server with one YAML file instead of a page of
