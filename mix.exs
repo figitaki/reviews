@@ -55,13 +55,13 @@ defmodule Reviews.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:phoenix, "~> 1.8.17"},
+      {:phoenix, "~> 1.8.19"},
       {:phoenix_ecto, "~> 4.5"},
       {:ecto_sql, "~> 3.13"},
       {:postgrex, ">= 0.0.0"},
       {:phoenix_html, "~> 4.4"},
       {:phoenix_live_reload, "~> 1.2", only: :dev},
-      {:phoenix_live_view, "~> 1.2.14"},
+      {:phoenix_live_view, "~> 1.2.17"},
       {:lazy_html, ">= 0.1.13", only: :test},
       {:sobelow, "== 0.18.1", only: [:dev, :test], runtime: false},
       {:phoenix_live_dashboard, "~> 0.9.1"},
@@ -83,14 +83,15 @@ defmodule Reviews.MixProject do
       {:ueberauth_github, "~> 0.8"},
       {:req, "~> 0.5"},
       {:joken, "~> 2.6"},
-      # Pinned to releases at least 7 days old (AGENTS.md); 0.14.7 and
-      # mdex_native 0.3.2 qualify from 2026-11-21.
-      {:mdex, "== 0.14.6"},
-      {:mdex_native, "== 0.3.1"},
+      # Pinned to releases at least 7 days old (AGENTS.md); 0.15.2 and
+      # mdex_native 0.3.8 qualify from 2026-12-20.
+      {:mdex, "== 0.15.1"},
+      {:mdex_native, "== 0.3.6"},
       {:fastest_mcp, "~> 1.0.1"},
       # Reads the deployment config file (Reviews.ConfigFile). yamerl comes
-      # with it, and through fastest_mcp already.
-      {:yaml_elixir, "~> 2.12"},
+      # with it, and through fastest_mcp already. Pinned to 2.13.0 (at least
+      # 7 days old, fixes EEF-CVE-2026-140436); 2.13.1 qualifies from 2026-12-20.
+      {:yaml_elixir, "== 2.13.0"},
       # idna 7.1.0 has EEF-CVE-2026-117678. jsv (through fastest_mcp) still
       # asks for ~> 6.0 or ~> 7.0; drop the override once it allows 8.
       {:idna, "~> 8.0", override: true},

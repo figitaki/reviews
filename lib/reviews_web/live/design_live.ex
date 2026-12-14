@@ -452,8 +452,7 @@ defmodule ReviewsWeb.DesignLive do
             <li>
               Every button is <code>&lt;.ds_button&gt;</code>. Pass <code>navigate</code>,
               <code>patch</code>
-              or <code>href</code>
-              for a link that looks the same.
+              or <code>href</code> for a link that looks the same.
             </li>
             <li>
               Primary is the one main action in a view. Secondary is everything else. Ghost is for

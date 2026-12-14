@@ -143,8 +143,7 @@ defmodule ReviewsWeb.DeviceHTML do
 
             <p id="device-confirm-warning" class="poppy-consent-note">
               Check that this code matches the one in your terminal. Allow it only if you ran
-              <code>reviews login</code>
-              yourself, just now. If someone sent you this link, deny it.
+              <code>reviews login</code> yourself, just now. If someone sent you this link, deny it.
             </p>
 
             <form
